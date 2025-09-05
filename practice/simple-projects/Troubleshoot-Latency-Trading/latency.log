@@ -1,0 +1,16 @@
+Jun 19, 2025 12:04:32 AM com.trading.latency.MarketDataLatencyTracker logTimestamp
+INFO: Packet Received at 2025-06-19T00:04:32.013426
+Jun 19, 2025 12:04:37 AM com.trading.latency.MarketDataLatencyTracker logTimestamp
+INFO: Decoded at 2025-06-19T00:04:37.081512
+Jun 19, 2025 12:04:40 AM com.trading.latency.MarketDataLatencyTracker logTimestamp
+INFO: Processed at 2025-06-19T00:04:40.088615
+Jun 19, 2025 12:04:44 AM com.trading.latency.MarketDataLatencyTracker logTimestamp
+INFO: Delivered at 2025-06-19T00:04:44.095306
+Jun 19, 2025 12:18:55 AM com.trading.latency.MarketDataLatencyTracker logTimestamp
+INFO: Packet Received at 2025-06-19T00:18:55.207918
+Jun 19, 2025 12:19:00 AM com.trading.latency.MarketDataLatencyTracker logTimestamp
+INFO: Decoded at 2025-06-19T00:19:00.291116
+Jun 19, 2025 12:19:03 AM com.trading.latency.MarketDataLatencyTracker logTimestamp
+INFO: Processed at 2025-06-19T00:19:03.293835
+Jun 19, 2025 12:19:07 AM com.trading.latency.MarketDataLatencyTracker logTimestamp
+INFO: Delivered at 2025-06-19T00:19:07.298878
